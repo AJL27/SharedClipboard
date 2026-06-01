@@ -1,0 +1,11 @@
+#cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+venv/
+.env
+models/
+GPT4All.app
+*.gguf
